@@ -1,0 +1,9 @@
+bin/
+*.test
+tmp/
+build/
+__pycache__/
+.env
+Thumbs.db
+*.tmp
+.DS_Store
