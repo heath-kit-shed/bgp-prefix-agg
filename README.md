@@ -1,0 +1,1 @@
+Reads CIDR prefixes from stdin, deduplicates valid IPv4/IPv6 routes into a compact JSON array, and supports a -q flag to suppress parse warnings.
